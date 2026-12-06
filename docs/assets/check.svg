@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="150" viewBox="0 0 720 150" role="img" aria-label="journey check output: three journeys pass">
+<rect width="720" height="150" rx="8" fill="#14232b"/>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#d7e3e8">
+<text x="20" y="34" fill="#8fa5ae">$ <tspan fill="#d7e3e8">npx journey check</tspan></text>
+<text x="20" y="64"><tspan fill="#6cc6e8">✓</tspan> create-note [viewport=desktop theme=light] fallback 0 fragile 0</text>
+<text x="20" y="90"><tspan fill="#6cc6e8">✓</tspan> create-note [viewport=mobile theme=light] fallback 0 fragile 0</text>
+<text x="20" y="116"><tspan fill="#6cc6e8">✓</tspan> settings-theme [viewport=desktop theme=light] fallback 0 fragile 0</text>
+</g>
+</svg>
